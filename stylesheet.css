@@ -1,0 +1,46 @@
+h1 {
+    text-align: center;
+}
+
+.display {
+    border: 2px solid black;
+    padding: 15px 30px;
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.score {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.response {
+    text-align: center;
+    font-weight: bold;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.player img, .computer img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.player img:not([src]), .computer img:not([src]) {
+    display: none;
+}
