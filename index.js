@@ -36,7 +36,9 @@ function makeGuess(humanGuess) {
     let computerGuess = getComputerGuess()
 
     humanImg.src = `images/${humanGuess.toLowerCase()}.gif`
+    humanImg.hidden = false
     computerImg.src = `images/${computerGuess.toLowerCase()}.gif`
+    computerImg.hidden = false;
 
     if (humanGuess === computerGuess) {
         responseDiv.textContent = `It's a tie! No score.`
@@ -63,7 +65,6 @@ function updateScore() {
         gameState = score
         localStorage.setItem("state", JSON.stringify(score))
     }
-
 
     document.getElementById("human_score").textContent = `Human: ${score.Human}`
     document.getElementById("computer_score").textContent = `Computer: ${score.Computer}`
